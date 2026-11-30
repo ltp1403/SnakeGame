@@ -1,8 +1,6 @@
 package controller;
 
-import model.Direction;
-import model.Position;
-import model.Snake;
+import model.*;
 
 public class Main {
 	public static void main(String[] args) {
@@ -15,6 +13,10 @@ public class Main {
 		s.move();
 		System.out.println(s.getBody());
 		System.out.println("Tu can: "+ s.hitsItself());
+		
+		//
+		Food f= new BonusFood(new Position(7, 6));
+		System.out.println(f.getName()+": +"+f.getScore()+" diem");
 	}
 
 }

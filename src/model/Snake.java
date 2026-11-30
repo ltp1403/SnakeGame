@@ -52,5 +52,10 @@ public class Snake {
 	public boolean occupies(Position p) {
 		return body.contains(p);
 	}
+	
+	public void shrink() {
+		if (body.size()>1) 
+			body.removeLast();
+	}
 
 }
